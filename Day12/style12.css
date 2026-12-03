@@ -1,0 +1,41 @@
+*{
+    box-sizing: border-box;
+}
+
+.avatar{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile-container{
+    display: flex;
+    align-items: center;
+    background-color: rgb(99, 69, 69);
+    padding: 25px;
+    border-radius: 25px;
+    color: white;
+}
+
+.user-details{
+    margin-left: 20px;
+}
+
+.user-info{
+    display: flex;
+    align-items: center;
+}
+
+.user-details h2,
+.user-details p {
+    margin: 5px 0;
+}
+
+button{
+    margin-left: auto;
+    padding: 10px 20px;
+    background-color: rgb(70, 70, 190);
+    border-radius: 10px;
+    cursor: pointer;
+}
