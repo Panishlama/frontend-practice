@@ -1,0 +1,62 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 40px;
+    font-family: 'Poppins', sans-serif;
+    background: #f2f2f2;
+}
+
+.hero{
+    display: grid;
+    width: 90%;
+    margin : auto;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+    height: auto;
+    grid-template-columns: 1.2fr 1fr;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 20px;
+}
+
+.content h1 {
+    width: 100%;
+    font-size: 36px;
+}
+
+.content p {
+    width: 100%;
+    font-size: 18px;
+    color: #666;
+}
+
+.content button {
+    width: 150px;
+    padding: 10px;
+    border: none;
+    background: #ff4b2b;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        height: auto;
+        gap: 30px;
+    }
+
+    .image img {
+       height: 250px;
+    }
+}
